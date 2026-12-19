@@ -7,7 +7,7 @@
 
 An end-to-end data science and machine learning web application analyzing state-wise electricity consumption, renewable energy transition, and future power demand across **33 Indian States and Union Territories** (FY 2020–21 to FY 2025–26).
 
-🚀 **Live Working Prototype:** [Launch Interactive Dashboard]([YOUR_LIVE_STREAMLIT_LINK_HERE](https://india-energy-analytics-mrtagptibmejxcedy44ucc.streamlit.app/))
+🚀 **Live Working Prototype:** [Launch Interactive Dashboard](https://india-energy-analytics-mrtagptibmejxcedy44ucc.streamlit.app/)
 
 ---
 
