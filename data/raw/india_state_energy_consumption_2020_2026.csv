@@ -1,0 +1,199 @@
+State_UT,Region,Year,Financial_Year,Population_Millions,Energy_Requirement_MU,Energy_Supplied_MU,Energy_Not_Supplied_MU,Deficit_Pct,Per_Capita_Requirement_kWh,Thermal_Share_Pct,Hydro_Share_Pct,Renewable_Share_Pct,Nuclear_Share_Pct,Data_Status,YoY_Demand_Growth_Pct
+Andhra Pradesh,Southern,2020,2020-21,52.6,63241,62988,253,0.4,1202.3,70.0,6.5,22.0,1.5,Estimated_From_CEA_National_Trend,
+Andhra Pradesh,Southern,2021,2021-22,52.86,68413,68139,274,0.4,1294.2,68.4,6.5,23.6,1.5,Official_CEA_PIB_Actual,8.18
+Andhra Pradesh,Southern,2022,2022-23,53.13,72302,71940,362,0.5,1360.9,66.8,6.5,25.2,1.5,Official_CEA_PIB_Actual,5.68
+Andhra Pradesh,Southern,2023,2023-24,53.39,80209,79968,241,0.3,1502.3,65.2,6.5,26.8,1.5,Official_CEA_PIB_Actual,10.94
+Andhra Pradesh,Southern,2024,2024-25,53.66,79028,78949,79,0.1,1472.8,63.6,6.5,28.4,1.5,Official_CEA_PIB_Actual,-1.47
+Andhra Pradesh,Southern,2025,2025-26,53.93,80451,80411,40,0.05,1491.8,62.0,6.5,30.0,1.5,Estimated_From_CEA_National_Trend,1.8
+Arunachal Pradesh,North-Eastern,2020,2020-21,1.52,795,792,3,0.38,523.0,14.1,82.0,3.9,0.0,Estimated_From_CEA_National_Trend,
+Arunachal Pradesh,North-Eastern,2021,2021-22,1.54,860,857,3,0.35,558.4,14.1,82.0,3.9,0.0,Official_CEA_PIB_Actual,8.18
+Arunachal Pradesh,North-Eastern,2022,2022-23,1.55,915,910,5,0.55,590.3,14.1,82.0,3.9,0.0,Official_CEA_PIB_Actual,6.4
+Arunachal Pradesh,North-Eastern,2023,2023-24,1.57,1014,1011,3,0.3,645.9,14.1,82.0,3.9,0.0,Official_CEA_PIB_Actual,10.82
+Arunachal Pradesh,North-Eastern,2024,2024-25,1.59,1056,1055,1,0.09,664.2,13.6,82.0,4.4,0.0,Estimated_From_CEA_National_Trend,4.14
+Arunachal Pradesh,North-Eastern,2025,2025-26,1.61,1075,1074,1,0.09,667.7,12.0,82.0,6.0,0.0,Estimated_From_CEA_National_Trend,1.8
+Assam,North-Eastern,2020,2020-21,34.8,9937,9897,40,0.4,285.5,74.8,20.0,5.2,0.0,Estimated_From_CEA_National_Trend,
+Assam,North-Eastern,2021,2021-22,35.18,10750,10707,43,0.4,305.6,74.8,20.0,5.2,0.0,Official_CEA_PIB_Actual,8.18
+Assam,North-Eastern,2022,2022-23,35.57,11465,11408,57,0.5,322.3,74.8,20.0,5.2,0.0,Official_CEA_PIB_Actual,6.65
+Assam,North-Eastern,2023,2023-24,35.96,12445,12408,37,0.3,346.1,74.8,20.0,5.2,0.0,Official_CEA_PIB_Actual,8.55
+Assam,North-Eastern,2024,2024-25,36.36,12964,12951,13,0.1,356.5,73.6,20.0,6.4,0.0,Estimated_From_CEA_National_Trend,4.17
+Assam,North-Eastern,2025,2025-26,36.76,13197,13190,7,0.05,359.0,72.0,20.0,8.0,0.0,Estimated_From_CEA_National_Trend,1.8
+Bihar,Eastern,2020,2020-21,122.2,33478,33009,469,1.4,274.0,88.2,6.0,5.8,0.0,Estimated_From_CEA_National_Trend,
+Bihar,Eastern,2021,2021-22,124.16,36216,35709,507,1.4,291.7,88.2,6.0,5.8,0.0,Official_CEA_PIB_Actual,8.18
+Bihar,Eastern,2022,2022-23,126.14,39545,38853,692,1.75,313.5,88.2,6.0,5.8,0.0,Official_CEA_PIB_Actual,9.19
+Bihar,Eastern,2023,2023-24,128.16,41514,41078,436,1.05,323.9,88.2,6.0,5.8,0.0,Official_CEA_PIB_Actual,4.98
+Bihar,Eastern,2024,2024-25,130.21,43245,43202,43,0.1,332.1,86.6,6.0,7.4,0.0,Estimated_From_CEA_National_Trend,4.17
+Bihar,Eastern,2025,2025-26,132.29,44023,44001,22,0.05,332.8,85.0,6.0,9.0,0.0,Estimated_From_CEA_National_Trend,1.8
+Chandigarh,Northern,2020,2020-21,1.2,1485,1479,6,0.4,1237.5,62.9,25.0,9.1,3.0,Estimated_From_CEA_National_Trend,
+Chandigarh,Northern,2021,2021-22,1.21,1606,1600,6,0.37,1327.3,62.9,25.0,9.1,3.0,Official_CEA_PIB_Actual,8.15
+Chandigarh,Northern,2022,2022-23,1.23,1788,1779,9,0.5,1453.7,62.8,25.0,9.2,3.0,Official_CEA_PIB_Actual,11.33
+Chandigarh,Northern,2023,2023-24,1.24,1789,1784,5,0.28,1442.7,61.2,25.0,10.8,3.0,Official_CEA_PIB_Actual,0.06
+Chandigarh,Northern,2024,2024-25,1.26,1864,1862,2,0.11,1479.4,59.6,25.0,12.4,3.0,Estimated_From_CEA_National_Trend,4.19
+Chandigarh,Northern,2025,2025-26,1.27,1898,1897,1,0.05,1494.5,58.0,25.0,14.0,3.0,Estimated_From_CEA_National_Trend,1.82
+Chhattisgarh,Western,2020,2020-21,29.2,29496,29378,118,0.4,1010.1,90.8,3.5,5.2,0.5,Estimated_From_CEA_National_Trend,
+Chhattisgarh,Western,2021,2021-22,29.58,31908,31780,128,0.4,1078.7,90.8,3.5,5.2,0.5,Official_CEA_PIB_Actual,8.18
+Chhattisgarh,Western,2022,2022-23,29.96,37446,37259,187,0.5,1249.9,90.8,3.5,5.2,0.5,Official_CEA_PIB_Actual,17.36
+Chhattisgarh,Western,2023,2023-24,30.35,39930,39810,120,0.3,1315.7,90.8,3.5,5.2,0.5,Official_CEA_PIB_Actual,6.63
+Chhattisgarh,Western,2024,2024-25,30.75,41595,41553,42,0.1,1352.7,89.6,3.5,6.4,0.5,Estimated_From_CEA_National_Trend,4.17
+Chhattisgarh,Western,2025,2025-26,31.15,42344,42323,21,0.05,1359.4,88.0,3.5,8.0,0.5,Estimated_From_CEA_National_Trend,1.8
+Dadra & Nagar Haveli and Daman & Diu,Western,2020,2020-21,1.04,8720,8685,35,0.4,8384.6,80.3,5.0,11.7,3.0,Estimated_From_CEA_National_Trend,
+Dadra & Nagar Haveli and Daman & Diu,Western,2021,2021-22,1.08,9433,9395,38,0.4,8734.3,80.3,5.0,11.7,3.0,Official_CEA_PIB_Actual,8.18
+Dadra & Nagar Haveli and Daman & Diu,Western,2022,2022-23,1.11,10018,9968,50,0.5,9025.2,78.8,5.0,13.2,3.0,Official_CEA_PIB_Actual,6.2
+Dadra & Nagar Haveli and Daman & Diu,Western,2023,2023-24,1.15,10164,10134,30,0.3,8838.3,77.2,5.0,14.8,3.0,Official_CEA_PIB_Actual,1.46
+Dadra & Nagar Haveli and Daman & Diu,Western,2024,2024-25,1.19,10852,10841,11,0.1,9119.3,75.6,5.0,16.4,3.0,Official_CEA_PIB_Actual,6.77
+Dadra & Nagar Haveli and Daman & Diu,Western,2025,2025-26,1.24,11047,11041,6,0.05,8908.9,74.0,5.0,18.0,3.0,Estimated_From_CEA_National_Trend,1.8
+Delhi,Northern,2020,2020-21,20.3,28775,28660,115,0.4,1417.5,71.9,14.0,11.1,3.0,Estimated_From_CEA_National_Trend,
+Delhi,Northern,2021,2021-22,20.67,31128,31003,125,0.4,1506.0,71.9,14.0,11.1,3.0,Official_CEA_PIB_Actual,8.18
+Delhi,Northern,2022,2022-23,21.04,35143,34967,176,0.5,1670.3,70.8,14.0,12.2,3.0,Official_CEA_PIB_Actual,12.9
+Delhi,Northern,2023,2023-24,21.42,35501,35394,107,0.3,1657.4,69.2,14.0,13.8,3.0,Official_CEA_PIB_Actual,1.02
+Delhi,Northern,2024,2024-25,21.8,36981,36944,37,0.1,1696.4,67.6,14.0,15.4,3.0,Estimated_From_CEA_National_Trend,4.17
+Delhi,Northern,2025,2025-26,22.19,37647,37628,19,0.05,1696.6,66.0,14.0,17.0,3.0,Estimated_From_CEA_National_Trend,1.8
+Goa,Western,2020,2020-21,1.55,4112,4096,16,0.39,2652.9,81.9,4.0,11.1,3.0,Estimated_From_CEA_National_Trend,
+Goa,Western,2021,2021-22,1.56,4448,4430,18,0.4,2851.3,81.9,4.0,11.1,3.0,Official_CEA_PIB_Actual,8.17
+Goa,Western,2022,2022-23,1.57,4669,4646,23,0.49,2973.9,80.8,4.0,12.2,3.0,Official_CEA_PIB_Actual,4.97
+Goa,Western,2023,2023-24,1.58,5111,5096,15,0.29,3234.8,79.2,4.0,13.8,3.0,Official_CEA_PIB_Actual,9.47
+Goa,Western,2024,2024-25,1.59,5324,5319,5,0.09,3348.4,77.6,4.0,15.4,3.0,Estimated_From_CEA_National_Trend,4.17
+Goa,Western,2025,2025-26,1.6,5420,5417,3,0.06,3387.5,76.0,4.0,17.0,3.0,Estimated_From_CEA_National_Trend,1.8
+Gujarat,Western,2020,2020-21,69.2,114582,114124,458,0.4,1655.8,60.0,3.5,33.5,3.0,Estimated_From_CEA_National_Trend,
+Gujarat,Western,2021,2021-22,70.1,123953,123457,496,0.4,1768.2,58.4,3.5,35.1,3.0,Official_CEA_PIB_Actual,8.18
+Gujarat,Western,2022,2022-23,71.01,139043,138348,695,0.5,1958.1,56.8,3.5,36.7,3.0,Official_CEA_PIB_Actual,12.17
+Gujarat,Western,2023,2023-24,71.93,145768,145331,437,0.3,2026.5,55.2,3.5,38.3,3.0,Official_CEA_PIB_Actual,4.84
+Gujarat,Western,2024,2024-25,72.87,152400,152248,152,0.1,2091.4,53.6,3.5,39.9,3.0,Official_CEA_PIB_Actual,4.55
+Gujarat,Western,2025,2025-26,73.82,155967,155889,78,0.05,2112.8,52.0,3.5,41.5,3.0,Official_CEA_PIB_Annualized_11M,2.34
+Haryana,Northern,2020,2020-21,29.2,51303,51098,205,0.4,1757.0,74.6,11.0,12.4,2.0,Estimated_From_CEA_National_Trend,
+Haryana,Northern,2021,2021-22,29.55,55499,55277,222,0.4,1878.1,74.4,11.0,12.6,2.0,Official_CEA_PIB_Actual,8.18
+Haryana,Northern,2022,2022-23,29.91,61451,61144,307,0.5,2054.5,72.8,11.0,14.2,2.0,Official_CEA_PIB_Actual,10.72
+Haryana,Northern,2023,2023-24,30.26,63983,63791,192,0.3,2114.4,71.2,11.0,15.8,2.0,Official_CEA_PIB_Actual,4.12
+Haryana,Northern,2024,2024-25,30.63,66651,66584,67,0.1,2176.0,69.6,11.0,17.4,2.0,Estimated_From_CEA_National_Trend,4.17
+Haryana,Northern,2025,2025-26,30.99,67851,67817,34,0.05,2189.4,68.0,11.0,19.0,2.0,Estimated_From_CEA_National_Trend,1.8
+Himachal Pradesh,Northern,2020,2020-21,7.36,11199,11154,45,0.4,1521.6,13.2,81.0,5.8,0.0,Estimated_From_CEA_National_Trend,
+Himachal Pradesh,Northern,2021,2021-22,7.4,12115,12067,48,0.4,1637.2,13.2,81.0,5.8,0.0,Official_CEA_PIB_Actual,8.18
+Himachal Pradesh,Northern,2022,2022-23,7.45,12649,12586,63,0.5,1697.9,13.2,81.0,5.8,0.0,Official_CEA_PIB_Actual,4.41
+Himachal Pradesh,Northern,2023,2023-24,7.49,12805,12767,38,0.3,1709.6,13.2,81.0,5.8,0.0,Official_CEA_PIB_Actual,1.23
+Himachal Pradesh,Northern,2024,2024-25,7.54,13339,13326,13,0.1,1769.1,11.6,81.0,7.4,0.0,Estimated_From_CEA_National_Trend,4.17
+Himachal Pradesh,Northern,2025,2025-26,7.58,13579,13572,7,0.05,1791.4,10.0,81.0,9.0,0.0,Estimated_From_CEA_National_Trend,1.8
+Jammu & Kashmir,Northern,2020,2020-21,13.6,18448,18190,258,1.4,1356.5,24.1,72.0,3.9,0.0,Estimated_From_CEA_National_Trend,
+Jammu & Kashmir,Northern,2021,2021-22,13.71,19957,19678,279,1.4,1455.7,24.1,72.0,3.9,0.0,Official_CEA_PIB_Actual,8.18
+Jammu & Kashmir,Northern,2022,2022-23,13.82,19639,19295,344,1.75,1421.1,24.1,72.0,3.9,0.0,Official_CEA_PIB_Actual,-1.59
+Jammu & Kashmir,Northern,2023,2023-24,13.93,20040,19830,210,1.05,1438.6,24.1,72.0,3.9,0.0,Official_CEA_PIB_Actual,2.04
+Jammu & Kashmir,Northern,2024,2024-25,14.04,20876,20855,21,0.1,1486.9,23.6,72.0,4.4,0.0,Estimated_From_CEA_National_Trend,4.17
+Jammu & Kashmir,Northern,2025,2025-26,14.15,21252,21241,11,0.05,1501.9,22.0,72.0,6.0,0.0,Estimated_From_CEA_National_Trend,1.8
+Jharkhand,Eastern,2020,2020-21,38.1,10305,10161,144,1.4,270.5,91.4,4.0,4.6,0.0,Estimated_From_CEA_National_Trend,
+Jharkhand,Eastern,2021,2021-22,38.63,11148,10992,156,1.4,288.6,91.4,4.0,4.6,0.0,Official_CEA_PIB_Actual,8.18
+Jharkhand,Eastern,2022,2022-23,39.17,13278,13046,232,1.75,339.0,91.4,4.0,4.6,0.0,Official_CEA_PIB_Actual,19.11
+Jharkhand,Eastern,2023,2023-24,39.72,14408,14257,151,1.05,362.7,91.4,4.0,4.6,0.0,Official_CEA_PIB_Actual,8.51
+Jharkhand,Eastern,2024,2024-25,40.28,15009,14994,15,0.1,372.6,90.6,4.0,5.4,0.0,Estimated_From_CEA_National_Trend,4.17
+Jharkhand,Eastern,2025,2025-26,40.84,15279,15271,8,0.05,374.1,89.0,4.0,7.0,0.0,Estimated_From_CEA_National_Trend,1.8
+Karnataka,Southern,2020,2020-21,66.5,66961,66693,268,0.4,1006.9,49.0,14.0,34.0,3.0,Estimated_From_CEA_National_Trend,
+Karnataka,Southern,2021,2021-22,67.03,72437,72147,290,0.4,1080.7,47.4,14.0,35.6,3.0,Official_CEA_PIB_Actual,8.18
+Karnataka,Southern,2022,2022-23,67.57,75688,75310,378,0.5,1120.1,45.8,14.0,37.2,3.0,Official_CEA_PIB_Actual,4.49
+Karnataka,Southern,2023,2023-24,68.11,94088,93806,282,0.3,1381.4,44.2,14.0,38.8,3.0,Official_CEA_PIB_Actual,24.31
+Karnataka,Southern,2024,2024-25,68.65,98011,97913,98,0.1,1427.7,42.6,14.0,40.4,3.0,Estimated_From_CEA_National_Trend,4.17
+Karnataka,Southern,2025,2025-26,69.2,99775,99725,50,0.05,1441.8,41.0,14.0,42.0,3.0,Estimated_From_CEA_National_Trend,1.8
+Kerala,Southern,2020,2020-21,35.4,24570,24472,98,0.4,694.1,48.6,36.0,12.4,3.0,Estimated_From_CEA_National_Trend,
+Kerala,Southern,2021,2021-22,35.54,26579,26473,106,0.4,747.9,48.4,36.0,12.6,3.0,Official_CEA_PIB_Actual,8.18
+Kerala,Southern,2022,2022-23,35.68,27747,27608,139,0.5,777.7,46.8,36.0,14.2,3.0,Official_CEA_PIB_Actual,4.39
+Kerala,Southern,2023,2023-24,35.83,30943,30850,93,0.3,863.6,45.2,36.0,15.8,3.0,Official_CEA_PIB_Actual,11.52
+Kerala,Southern,2024,2024-25,35.97,32233,32201,32,0.1,896.1,43.6,36.0,17.4,3.0,Estimated_From_CEA_National_Trend,4.17
+Kerala,Southern,2025,2025-26,36.11,32813,32797,16,0.05,908.7,42.0,36.0,19.0,3.0,Estimated_From_CEA_National_Trend,1.8
+Madhya Pradesh,Western,2020,2020-21,83.8,79962,79642,320,0.4,954.2,77.3,8.0,13.7,1.0,Estimated_From_CEA_National_Trend,
+Madhya Pradesh,Western,2021,2021-22,84.89,86501,86155,346,0.4,1019.0,76.4,8.0,14.6,1.0,Official_CEA_PIB_Actual,8.18
+Madhya Pradesh,Western,2022,2022-23,85.99,92683,92220,463,0.5,1077.8,74.8,8.0,16.2,1.0,Official_CEA_PIB_Actual,7.15
+Madhya Pradesh,Western,2023,2023-24,87.11,99301,99003,298,0.3,1139.9,73.2,8.0,17.8,1.0,Official_CEA_PIB_Actual,7.14
+Madhya Pradesh,Western,2024,2024-25,88.24,104445,104341,104,0.1,1183.6,71.6,8.0,19.4,1.0,Official_CEA_PIB_Actual,5.18
+Madhya Pradesh,Western,2025,2025-26,89.39,103516,103464,52,0.05,1158.0,70.0,8.0,21.0,1.0,Official_CEA_PIB_Annualized_11M,-0.89
+Maharashtra,Western,2020,2020-21,123.6,159758,159119,639,0.4,1292.5,69.0,7.0,20.5,3.5,Estimated_From_CEA_National_Trend,
+Maharashtra,Western,2021,2021-22,124.71,172823,172132,691,0.4,1385.8,67.4,7.0,22.1,3.5,Official_CEA_PIB_Actual,8.18
+Maharashtra,Western,2022,2022-23,125.83,187309,186372,937,0.5,1488.6,65.8,7.0,23.7,3.5,Official_CEA_PIB_Actual,8.38
+Maharashtra,Western,2023,2023-24,126.97,207108,206487,621,0.3,1631.2,64.2,7.0,25.3,3.5,Official_CEA_PIB_Actual,10.57
+Maharashtra,Western,2024,2024-25,128.11,201816,201614,202,0.1,1575.3,62.6,7.0,26.9,3.5,Official_CEA_PIB_Actual,-2.56
+Maharashtra,Western,2025,2025-26,129.26,200132,200032,100,0.05,1548.3,61.0,7.0,28.5,3.5,Official_CEA_PIB_Annualized_11M,-0.83
+Manipur,North-Eastern,2020,2020-21,3.14,887,883,4,0.45,282.5,37.4,58.0,4.6,0.0,Estimated_From_CEA_National_Trend,
+Manipur,North-Eastern,2021,2021-22,3.17,960,956,4,0.42,302.8,37.4,58.0,4.6,0.0,Official_CEA_PIB_Actual,8.23
+Manipur,North-Eastern,2022,2022-23,3.21,1014,1009,5,0.49,315.9,37.4,58.0,4.6,0.0,Official_CEA_PIB_Actual,5.62
+Manipur,North-Eastern,2023,2023-24,3.24,1023,1020,3,0.29,315.7,37.4,58.0,4.6,0.0,Official_CEA_PIB_Actual,0.89
+Manipur,North-Eastern,2024,2024-25,3.28,1066,1065,1,0.09,325.0,36.6,58.0,5.4,0.0,Estimated_From_CEA_National_Trend,4.2
+Manipur,North-Eastern,2025,2025-26,3.32,1085,1084,1,0.09,326.8,35.0,58.0,7.0,0.0,Estimated_From_CEA_National_Trend,1.78
+Meghalaya,North-Eastern,2020,2020-21,3.26,1960,1952,8,0.41,601.2,27.4,68.0,4.6,0.0,Estimated_From_CEA_National_Trend,
+Meghalaya,North-Eastern,2021,2021-22,3.3,2120,2112,8,0.38,642.4,27.4,68.0,4.6,0.0,Official_CEA_PIB_Actual,8.16
+Meghalaya,North-Eastern,2022,2022-23,3.34,2237,2226,11,0.49,669.8,27.4,68.0,4.6,0.0,Official_CEA_PIB_Actual,5.52
+Meghalaya,North-Eastern,2023,2023-24,3.38,2236,2229,7,0.31,661.5,27.4,68.0,4.6,0.0,Official_CEA_PIB_Actual,-0.04
+Meghalaya,North-Eastern,2024,2024-25,3.42,2329,2327,2,0.09,681.0,26.6,68.0,5.4,0.0,Estimated_From_CEA_National_Trend,4.16
+Meghalaya,North-Eastern,2025,2025-26,3.46,2371,2370,1,0.04,685.3,25.0,68.0,7.0,0.0,Estimated_From_CEA_National_Trend,1.8
+Mizoram,North-Eastern,2020,2020-21,1.21,564,562,2,0.35,466.1,30.8,64.0,5.2,0.0,Estimated_From_CEA_National_Trend,
+Mizoram,North-Eastern,2021,2021-22,1.22,610,608,2,0.33,500.0,30.8,64.0,5.2,0.0,Official_CEA_PIB_Actual,8.16
+Mizoram,North-Eastern,2022,2022-23,1.24,645,642,3,0.47,520.2,30.8,64.0,5.2,0.0,Official_CEA_PIB_Actual,5.74
+Mizoram,North-Eastern,2023,2023-24,1.25,684,682,2,0.29,547.2,30.8,64.0,5.2,0.0,Official_CEA_PIB_Actual,6.05
+Mizoram,North-Eastern,2024,2024-25,1.26,713,712,1,0.14,565.9,29.6,64.0,6.4,0.0,Estimated_From_CEA_National_Trend,4.24
+Mizoram,North-Eastern,2025,2025-26,1.28,726,726,0,0.0,567.2,28.0,64.0,8.0,0.0,Estimated_From_CEA_National_Trend,1.82
+Nagaland,North-Eastern,2020,2020-21,2.18,813,810,3,0.37,372.9,40.8,54.0,5.2,0.0,Estimated_From_CEA_National_Trend,
+Nagaland,North-Eastern,2021,2021-22,2.2,880,876,4,0.45,400.0,40.8,54.0,5.2,0.0,Official_CEA_PIB_Actual,8.24
+Nagaland,North-Eastern,2022,2022-23,2.22,926,921,5,0.54,417.1,40.8,54.0,5.2,0.0,Official_CEA_PIB_Actual,5.23
+Nagaland,North-Eastern,2023,2023-24,2.25,921,918,3,0.33,409.3,40.8,54.0,5.2,0.0,Official_CEA_PIB_Actual,-0.54
+Nagaland,North-Eastern,2024,2024-25,2.27,959,958,1,0.1,422.5,39.6,54.0,6.4,0.0,Estimated_From_CEA_National_Trend,4.13
+Nagaland,North-Eastern,2025,2025-26,2.29,976,976,0,0.0,426.2,38.0,54.0,8.0,0.0,Estimated_From_CEA_National_Trend,1.77
+Odisha,Eastern,2020,2020-21,45.5,36791,36644,147,0.4,808.6,82.4,13.0,4.6,0.0,Estimated_From_CEA_National_Trend,
+Odisha,Eastern,2021,2021-22,45.86,39800,39641,159,0.4,867.9,82.4,13.0,4.6,0.0,Official_CEA_PIB_Actual,8.18
+Odisha,Eastern,2022,2022-23,46.23,42631,42418,213,0.5,922.2,82.4,13.0,4.6,0.0,Official_CEA_PIB_Actual,7.11
+Odisha,Eastern,2023,2023-24,46.6,41358,41234,124,0.3,887.5,82.4,13.0,4.6,0.0,Official_CEA_PIB_Actual,-2.99
+Odisha,Eastern,2024,2024-25,46.97,43083,43040,43,0.1,917.2,81.6,13.0,5.4,0.0,Estimated_From_CEA_National_Trend,4.17
+Odisha,Eastern,2025,2025-26,47.35,43858,43836,22,0.05,926.3,80.0,13.0,7.0,0.0,Estimated_From_CEA_National_Trend,1.8
+Puducherry,Southern,2020,2020-21,1.54,2675,2664,11,0.41,1737.0,78.6,5.0,12.4,4.0,Estimated_From_CEA_National_Trend,
+Puducherry,Southern,2021,2021-22,1.57,2894,2882,12,0.41,1843.3,78.4,5.0,12.6,4.0,Official_CEA_PIB_Actual,8.19
+Puducherry,Southern,2022,2022-23,1.6,3051,3036,15,0.49,1906.9,76.8,5.0,14.2,4.0,Official_CEA_PIB_Actual,5.43
+Puducherry,Southern,2023,2023-24,1.62,3456,3446,10,0.29,2133.3,75.2,5.0,15.8,4.0,Official_CEA_PIB_Actual,13.27
+Puducherry,Southern,2024,2024-25,1.65,3600,3596,4,0.11,2181.8,73.6,5.0,17.4,4.0,Estimated_From_CEA_National_Trend,4.17
+Puducherry,Southern,2025,2025-26,1.68,3665,3663,2,0.05,2181.5,72.0,5.0,19.0,4.0,Estimated_From_CEA_National_Trend,1.81
+Punjab,Northern,2020,2020-21,30.2,58095,57863,232,0.4,1923.7,63.6,22.0,12.4,2.0,Estimated_From_CEA_National_Trend,
+Punjab,Northern,2021,2021-22,30.41,62846,62595,251,0.4,2066.6,63.4,22.0,12.6,2.0,Official_CEA_PIB_Actual,8.18
+Punjab,Northern,2022,2022-23,30.62,69522,69174,348,0.5,2270.5,61.8,22.0,14.2,2.0,Official_CEA_PIB_Actual,10.62
+Punjab,Northern,2023,2023-24,30.84,69533,69324,209,0.3,2254.6,60.2,22.0,15.8,2.0,Official_CEA_PIB_Actual,0.02
+Punjab,Northern,2024,2024-25,31.05,72433,72361,72,0.1,2332.8,58.6,22.0,17.4,2.0,Estimated_From_CEA_National_Trend,4.17
+Punjab,Northern,2025,2025-26,31.27,73737,73700,37,0.05,2358.1,57.0,22.0,19.0,2.0,Estimated_From_CEA_National_Trend,1.8
+Rajasthan,Northern,2020,2020-21,78.5,83024,82692,332,0.4,1057.6,54.0,4.0,39.0,3.0,Estimated_From_CEA_National_Trend,
+Rajasthan,Northern,2021,2021-22,79.52,89814,89455,359,0.4,1129.5,52.4,4.0,40.6,3.0,Official_CEA_PIB_Actual,8.18
+Rajasthan,Northern,2022,2022-23,80.55,101801,101292,509,0.5,1263.8,50.8,4.0,42.2,3.0,Official_CEA_PIB_Actual,13.35
+Rajasthan,Northern,2023,2023-24,81.6,107422,107100,322,0.3,1316.4,49.2,4.0,43.8,3.0,Official_CEA_PIB_Actual,5.52
+Rajasthan,Northern,2024,2024-25,82.66,111901,111789,112,0.1,1353.8,47.6,4.0,45.4,3.0,Estimated_From_CEA_National_Trend,4.17
+Rajasthan,Northern,2025,2025-26,83.74,113915,113858,57,0.05,1360.3,46.0,4.0,47.0,3.0,Estimated_From_CEA_National_Trend,1.8
+Sikkim,Eastern,2020,2020-21,0.67,518,516,2,0.39,773.1,6.8,90.0,3.2,0.0,Estimated_From_CEA_National_Trend,
+Sikkim,Eastern,2021,2021-22,0.68,560,558,2,0.36,823.5,6.8,90.0,3.2,0.0,Official_CEA_PIB_Actual,8.11
+Sikkim,Eastern,2022,2022-23,0.68,587,584,3,0.51,863.2,6.8,90.0,3.2,0.0,Official_CEA_PIB_Actual,4.82
+Sikkim,Eastern,2023,2023-24,0.69,544,542,2,0.37,788.4,6.8,90.0,3.2,0.0,Official_CEA_PIB_Actual,-7.33
+Sikkim,Eastern,2024,2024-25,0.69,567,566,1,0.18,821.7,6.6,90.0,3.4,0.0,Estimated_From_CEA_National_Trend,4.23
+Sikkim,Eastern,2025,2025-26,0.7,577,577,0,0.0,824.3,5.0,90.0,5.0,0.0,Estimated_From_CEA_National_Trend,1.76
+Tamil Nadu,Southern,2020,2020-21,76.2,101514,101108,406,0.4,1332.2,53.0,6.0,35.0,6.0,Estimated_From_CEA_National_Trend,
+Tamil Nadu,Southern,2021,2021-22,76.58,109816,109377,439,0.4,1434.0,51.4,6.0,36.6,6.0,Official_CEA_PIB_Actual,8.18
+Tamil Nadu,Southern,2022,2022-23,76.96,114798,114224,574,0.5,1491.7,49.8,6.0,38.2,6.0,Official_CEA_PIB_Actual,4.54
+Tamil Nadu,Southern,2023,2023-24,77.35,126163,125785,378,0.3,1631.1,48.2,6.0,39.8,6.0,Official_CEA_PIB_Actual,9.9
+Tamil Nadu,Southern,2024,2024-25,77.74,130413,130283,130,0.1,1677.6,46.6,6.0,41.4,6.0,Official_CEA_PIB_Actual,3.37
+Tamil Nadu,Southern,2025,2025-26,78.12,131086,131020,66,0.05,1678.0,45.0,6.0,43.0,6.0,Official_CEA_PIB_Annualized_11M,0.52
+Telangana,Southern,2020,2020-21,37.5,65206,64945,261,0.4,1738.8,72.0,9.0,17.5,1.5,Estimated_From_CEA_National_Trend,
+Telangana,Southern,2021,2021-22,37.76,70539,70257,282,0.4,1868.1,70.4,9.0,19.1,1.5,Official_CEA_PIB_Actual,8.18
+Telangana,Southern,2022,2022-23,38.03,77832,77443,389,0.5,2046.6,68.8,9.0,20.7,1.5,Official_CEA_PIB_Actual,10.34
+Telangana,Southern,2023,2023-24,38.29,84623,84369,254,0.3,2210.1,67.2,9.0,22.3,1.5,Official_CEA_PIB_Actual,8.73
+Telangana,Southern,2024,2024-25,38.56,88152,88064,88,0.1,2286.1,65.6,9.0,23.9,1.5,Estimated_From_CEA_National_Trend,4.17
+Telangana,Southern,2025,2025-26,38.83,89739,89694,45,0.05,2311.1,64.0,9.0,25.5,1.5,Estimated_From_CEA_National_Trend,1.8
+Tripura,North-Eastern,2020,2020-21,4.04,1368,1363,5,0.37,338.6,84.1,12.0,3.9,0.0,Estimated_From_CEA_National_Trend,
+Tripura,North-Eastern,2021,2021-22,4.08,1480,1474,6,0.41,362.7,84.1,12.0,3.9,0.0,Official_CEA_PIB_Actual,8.19
+Tripura,North-Eastern,2022,2022-23,4.11,1547,1539,8,0.52,376.4,84.1,12.0,3.9,0.0,Official_CEA_PIB_Actual,4.53
+Tripura,North-Eastern,2023,2023-24,4.15,1691,1686,5,0.3,407.5,84.1,12.0,3.9,0.0,Official_CEA_PIB_Actual,9.31
+Tripura,North-Eastern,2024,2024-25,4.19,1762,1760,2,0.11,420.5,83.6,12.0,4.4,0.0,Estimated_From_CEA_National_Trend,4.2
+Tripura,North-Eastern,2025,2025-26,4.23,1794,1793,1,0.06,424.1,82.0,12.0,6.0,0.0,Estimated_From_CEA_National_Trend,1.82
+Uttar Pradesh,Northern,2020,2020-21,228.9,119662,119183,479,0.4,522.8,83.1,6.0,9.4,1.5,Estimated_From_CEA_National_Trend,
+Uttar Pradesh,Northern,2021,2021-22,231.65,129448,128930,518,0.4,558.8,83.1,6.0,9.4,1.5,Official_CEA_PIB_Actual,8.18
+Uttar Pradesh,Northern,2022,2022-23,234.43,144251,143530,721,0.5,615.3,82.8,6.0,9.7,1.5,Official_CEA_PIB_Actual,11.44
+Uttar Pradesh,Northern,2023,2023-24,237.24,148791,148345,446,0.3,627.2,81.2,6.0,11.3,1.5,Official_CEA_PIB_Actual,3.15
+Uttar Pradesh,Northern,2024,2024-25,240.09,154996,154841,155,0.1,645.6,79.6,6.0,12.9,1.5,Estimated_From_CEA_National_Trend,4.17
+Uttar Pradesh,Northern,2025,2025-26,242.97,157786,157707,79,0.05,649.4,78.0,6.0,14.5,1.5,Estimated_From_CEA_National_Trend,1.8
+Uttarakhand,Northern,2020,2020-21,11.3,14348,14291,57,0.4,1269.7,28.9,62.0,9.1,0.0,Estimated_From_CEA_National_Trend,
+Uttarakhand,Northern,2021,2021-22,11.42,15521,15459,62,0.4,1359.1,28.9,62.0,9.1,0.0,Official_CEA_PIB_Actual,8.18
+Uttarakhand,Northern,2022,2022-23,11.55,15647,15569,78,0.5,1354.7,28.8,62.0,9.2,0.0,Official_CEA_PIB_Actual,0.81
+Uttarakhand,Northern,2023,2023-24,11.68,15644,15597,47,0.3,1339.4,27.2,62.0,10.8,0.0,Official_CEA_PIB_Actual,-0.02
+Uttarakhand,Northern,2024,2024-25,11.81,16296,16280,16,0.1,1379.8,25.6,62.0,12.4,0.0,Estimated_From_CEA_National_Trend,4.17
+Uttarakhand,Northern,2025,2025-26,11.94,16589,16581,8,0.05,1389.4,24.0,62.0,14.0,0.0,Estimated_From_CEA_National_Trend,1.8
+West Bengal,Eastern,2020,2020-21,97.6,51951,51743,208,0.4,532.3,88.6,6.5,4.9,0.0,Estimated_From_CEA_National_Trend,
+West Bengal,Eastern,2021,2021-22,98.19,56200,55975,225,0.4,572.4,88.6,6.5,4.9,0.0,Official_CEA_PIB_Actual,8.18
+West Bengal,Eastern,2022,2022-23,98.77,60348,60046,302,0.5,611.0,88.6,6.5,4.9,0.0,Official_CEA_PIB_Actual,7.38
+West Bengal,Eastern,2023,2023-24,99.37,67576,67373,203,0.3,680.0,88.6,6.5,4.9,0.0,Official_CEA_PIB_Actual,11.98
+West Bengal,Eastern,2024,2024-25,99.96,70394,70324,70,0.1,704.2,87.6,6.5,5.9,0.0,Estimated_From_CEA_National_Trend,4.17
+West Bengal,Eastern,2025,2025-26,100.56,71661,71625,36,0.05,712.6,86.0,6.5,7.5,0.0,Estimated_From_CEA_National_Trend,1.8
